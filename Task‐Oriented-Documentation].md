@@ -24,3 +24,10 @@ Divide numbers or turn fractions into decimals with the "÷" or "/" key. For exa
 Multiply numbers using the "x" or "*" key. For example, to multiply 6 by 5, press "6," "x," "5," and then "=." The final answer will read "30."
 # 5
 Press the "=" button to get the answer to an equation. After inputting your equation's numbers and operations, such as addition or subtraction, hit "=" to get the final answer. For example, press "10," "+," "10," and then "=" to get a final answer of "20."
+# Healping vedio
+<div align="left">
+<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg"
+style="width:100%;">
+</a>
+</div>
