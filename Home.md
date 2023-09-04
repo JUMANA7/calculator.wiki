@@ -1,5 +1,6 @@
 # Overview
 Calculator programs let you perform simple math calculations without leaving the computer.
 # Table of content
-### [Functional Documentation] 
-### [Task-Oriented Documentation] 
+### [Functional Documentation](FunctionalDocumentation) 
+### [Task-Oriented Documentation](Task-OrientedDocumentation) 
+ 
