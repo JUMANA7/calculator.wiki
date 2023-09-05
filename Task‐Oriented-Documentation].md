@@ -27,5 +27,5 @@ Press the "=" button to get the answer to an equation. After inputting your equa
 # Healping vedio
 <div align="left">
 <a href="https://www.youtube.com/watch?v=jy9UxJGSpKc">
-<img src="https://img.youtube.com/watch?v=jy9UxJGSpKc/0.jpg" style="width:100%;">
+<img src="https://img.youtube.com//vi/v=jy9UxJGSpKc/0.jpg" style="width:100%;">
 </a> </div>
