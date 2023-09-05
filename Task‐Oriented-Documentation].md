@@ -26,6 +26,6 @@ Multiply numbers using the "x" or "*" key. For example, to multiply 6 by 5, pres
 Press the "=" button to get the answer to an equation. After inputting your equation's numbers and operations, such as addition or subtraction, hit "=" to get the final answer. For example, press "10," "+," "10," and then "=" to get a final answer of "20."
 # Healping vedio
 <div align="left">
-<a href="https://youtu.be/paHBCahJ93g?feature=shared">
-<img src="https://youtu.be/paHBCahJ93g?feature=shared/0.jpg" style="width:100%;">
+<a href="https://www.youtube.com/watch?v=jy9UxJGSpKc">
+<img src="https://img.youtube.com/watch?v=jy9UxJGSpKc/0.jpg" style="width:100%;">
 </a> </div>
